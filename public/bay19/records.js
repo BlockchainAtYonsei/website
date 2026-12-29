@@ -710,6 +710,23 @@ window.collection = {
         ]
       },
       {
+        "id": "klamp",
+        "title": "Klamp",
+        "description": "토큰 발행자가 공식 Uniswap v4 유동성 풀을 ENSv2에 등록하면, 거래 경로를 찾는 앱이 이 기록을 조회해 해당 풀을 식별할 수 있습니다.",
+        "group": "Hackathon",
+        "field": "ETHGlobal Tokyo 2026",
+        "period": "2026 Fall",
+        "event": "tokyo",
+        "art": "links-study",
+        "style": "ink2",
+        "links": [
+          [
+            "GitHub",
+            "https://github.com/EarthIsMine/klamp"
+          ]
+        ]
+      },
+      {
         "id": "geth-pr",
         "title": "go-ethereum #35994",
         "field": "Geth",
@@ -2316,13 +2333,13 @@ window.collection = {
         "title": "ETHGlobal Tokyo 2026",
         "group": "Hackathon",
         "art": "tokyo",
-        "field": "Watermark",
+        "field": "Watermark · Klamp",
         "date": "2026-09-27",
         "period": "2026 Fall",
         "style": "photo",
         "links": [
           [
-            "ETHGlobal",
+            "Watermark on ETHGlobal",
             "https://ethglobal.com/showcase/watermark-68230"
           ]
         ]

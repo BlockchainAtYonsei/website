@@ -655,10 +655,15 @@ if (Object.hasOwn(formerSections,location.hash)) history.replaceState(null, "", 
       const link = (key, label) => {
         if (!items.find((x) => x[0] === key)) items.push([key, label]);
       };
+      if (k === "events" && r.id === "tokyo") {
+        link(path("projects", "watermark"), "Watermark");
+        link(path("projects", "klamp"), "Klamp");
+      }
       for (const [label, href] of r.links) link(href, label);
       if (k === "projects") {
         if (r.award) link(path("awards", r.award), r.field);
-        if (r.event) link(path("events", r.event), "Geth session");
+        const event = r.event && byId("events", r.event);
+        if (event) link(path("events", event.id), event.id === "geth" ? "Geth session" : event.title);
         if (r.id === "watermark") link(path("gallery", "tokyo-stage"), "Gallery");
       }
       if (k === "awards") {
@@ -668,7 +673,6 @@ if (Object.hasOwn(formerSections,location.hash)) history.replaceState(null, "", 
       if (k === "events") {
         const first = data.gallery.find((g) => g.event === r.id);
         if (first) link(path("gallery", first.id), "Gallery");
-        if (r.id === "tokyo") link(path("projects", "watermark"), "Watermark");
         if (r.id === "geth") link(path("projects", "geth-pr"), "go-ethereum #35994");
         if (r.id.startsWith("internal-")) link("#archive/projects?type=Regular+Session&q=" + encodeURIComponent(r.field), "Project reports");
         if (r.group === "External Session" && !first) link("#archive/events?type=External+Session", "External sessions");
