@@ -4028,7 +4028,7 @@ if (Object.hasOwn(formerSections,location.hash)) history.replaceState(null, "", 
   <div class="two-up outcomes">
    <div><a href="#research-team">Research ${arrow2}</a><h4>4 Articles</h4>
     <p>개인 1편, 팀 1편, 정규 프로젝트 공동 집필 2편 포함</p>
-    <p>관심 분야 뉴스트래킹 10회</p>
+    <p>관심 분야 뉴스트래킹 매주 최소 2건</p>
     <a class="small-case" href="#archive/publications?type=Research+Articles">지난 학기 아티클 ${arrow2}</a></div>
    <div><a href="#engineering-team">Engineering ${arrow2}</a><h4>3 Projects</h4>
     <p>프로토콜 프로젝트 1건, 정규 프로젝트 2건</p>
