@@ -433,14 +433,47 @@ svg {
   align-items: center;
 }
 .apply {
-  top: 27px;
+  top: 24px;
   right: 3%;
-  color: white;
-  font-size: clamp(15px, 1.27vw, 22px);
-  letter-spacing: -.042em;
-  gap: .7em;
-  padding: 5px 0;
-  border-bottom: 1px solid #ffffffad;
+  min-height: 48px;
+  padding: 4px 4px 4px 18px;
+  gap: 1em;
+  background: #fff;
+  color: var(--ink);
+  box-shadow: 0 0 0 1px #03153440, 0 3px 0 #03297a;
+  font: 680 clamp(18px, 1.3vw, 22px)/1.2 var(--display);
+  white-space: nowrap;
+  touch-action: manipulation;
+  letter-spacing: -.035em;
+  transition: color .18s, box-shadow .18s;
+}
+.apply > .arrow {
+  pointer-events: none;
+  width: 40px;
+  height: 40px;
+  padding: 9px;
+  background: var(--blue);
+  color: #fff;
+  stroke-width: 2;
+  transition: background-color .18s;
+}
+.apply:hover,
+.apply:focus-visible {
+  color: var(--blue);
+}
+.apply:hover > .arrow,
+.apply:focus-visible > .arrow {
+  transform: none;
+  background: var(--ink);
+}
+.apply:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 4px;
+  box-shadow: 0 0 0 4px var(--ink);
+}
+.apply:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #03297a;
 }
 .down {
   width: 50px;
@@ -1448,11 +1481,11 @@ summary:hover,
     font-size: 5.75cqw;
   }
   .apply {
-    top: 20px;
-    left: var(--edge);
-    right: auto;
-    font-size: 14px;
-    text-shadow: 0 1px 3px #021235;
+    top: clamp(10px, 3svh, 16px);
+    right: var(--edge);
+    padding-left: 15px;
+    font-size: 16px;
+    gap: .8em;
   }
   .cloud-print {
     mask-image: linear-gradient(#000 93%, transparent 97.8%);
