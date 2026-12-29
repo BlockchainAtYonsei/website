@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7faff">
+<title>19기 지원서 | Blockchain at Yonsei</title>
+<meta name="description" content="연세대학교 블록체인 학회 BAY 19기 신입 학회원 지원서. 2027년 1월 13일 수요일 오후 11시 59분 접수 마감.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/bay19/art/symbol.png">
+<link rel="preload" href="/bay19/type/suit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/apply/form.css">
+<script type="module" src="/apply/form.js"></script>
+</head>
+<body>
+<header class="mast">
+ <div class="width"><a href="/" class="brand"><img src="/bay19/art/symbol.png" width="28" height="28" alt="">Blockchain at Yonsei</a><a class="guide" href="/recruitment" target="_blank" rel="noopener">모집 요강 <span class="up" aria-hidden="true">↗</span></a></div>
+</header>
+<main class="width">
+ <aside>
+  <div class="poster">
+   <div class="edition"><b>2027 Spring</b> <span>Recruitment</span></div>
+   <h1>19기 지원서</h1>
+   <p class="deadline">1월 13일 (수) 23:59 마감</p>
+   <img class="number" src="/bay19/art/19.png" alt="" width="295" height="254">
+  </div>
+  <nav aria-label="작성 순서" id="steps">
+    <button type="button" data-step="0" aria-current="step"><small>01</small>기본 정보 &amp; 희망 팀</button>
+    <button type="button" data-step="1" disabled><small>02</small>지원 동기 &amp; 경험</button>
+    <button type="button" data-step="2" disabled><small>03</small>활동 &amp; 면접 일정</button>
+    <button type="button" data-step="3" disabled><small>04</small>확인 및 제출</button>
+  </nav>
+  <a class="mail" href="mailto:blockchainatyonsei@gmail.com">모집 문의 <span>blockchainatyonsei@gmail.com</span></a>
+ </aside>
+ <div class="workspace">
+  <noscript>지원서를 작성하려면 자바스크립트를 켜주세요.</noscript>
+  <div class="notice" role="status" id="notice" hidden></div>
+  <form id="application" action="/api/applications" method="post" novalidate>
+   <header class="form-head"><div class="kicker">Application <span id="position">01 / 04</span></div>
+    <div class="save"><span id="saved" aria-live="polite"></span><button type="button" id="clear-draft">초기화</button></div>
+   </header>
+   <section class="page">
+    <h2 tabindex="-1">기본 정보</h2>
+    <div class="pair">
+     <label>이름<input name="name" type="text" placeholder="이름" autocomplete="name" maxlength="80" required></label>
+     <label>소속 <em>선택</em><input name="affiliation" type="text" placeholder="학교와 전공 또는 직장" maxlength="160"></label>
+     <label>이메일<input name="email" type="email" autocomplete="email" placeholder="name@example.com" maxlength="180" required></label>
+     <label>휴대전화<input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000" maxlength="26" required></label>
+    </div>
+    <div class="separator"></div>
+    <fieldset><legend>어느 팀에 지원하시나요?</legend>
+    <p class="explain">1지망을 선택해 주세요. 두 팀에 모두 지원하더라도 최종 소속은 한 팀입니다.</p>
+    <div class="teams">
+     <label class="team"><input type="radio" name="first" value="Research" required><span>Research<small>리서치팀</small></span><img width="92" height="92" src="/bay19/art/research.png" alt=""></label>
+     <label class="team"><input type="radio" name="first" value="Engineering" required><span>Engineering<small>엔지니어링팀</small></span><img width="92" height="92" src="/bay19/art/engineering.png" alt=""></label>
+    </div>
+    <label class="check" id="second-label"><input type="checkbox" name="second" disabled><span><span id="second-copy">다른 팀에도 2지망으로 지원할게요.</span> <em>선택</em></span></label>
+    <p class="team-hint" id="engineering" hidden>Engineering 지원에는 기초 프로그래밍과 GitHub 사용 경험이 필요합니다. Ethereum과 Solidity는 온보딩에서 처음 배워도 괜찮아요.</p>
+    </fieldset>
+   </section>
+   <section class="page" hidden>
+    <h2 tabindex="-1">지원 동기 &amp; 경험</h2>
+    <div class="questions" id="questions"></div>
+    <label class="links">참고 링크 <em>선택</em>
+     <span class="explain">공개할 수 있는 포트폴리오, GitHub, 아티클 주소를 한 줄에 하나씩 적어 주세요.</span>
+     <textarea rows="2" spellcheck="false" name="links" placeholder="https://" maxlength="1500"></textarea>
+    </label>
+   </section>
+   <section class="page" hidden>
+    <h2 tabindex="-1">활동 일정</h2>
+    <dl class="schedule">
+     <div><dt>방학 중 6주</dt><dd>1월 21일 ~ 2월 25일<span>온보딩 포함 주 6~8시간 예상</span></dd></div>
+     <div><dt>학기 중 15주</dt><dd>정규 프로젝트 2회, 외부 세션 &amp; 팀별 활동<span>대면 세션 포함 주 8~10시간 예상</span></dd></div>
+    </dl>
+    <label class="check"><input name="thursday" type="checkbox" required><span>매주 목요일 19:30 연세대학교 신촌캠퍼스 대면 세션에 참석할 수 있습니다.</span></label>
+    <fieldset class="continuity"><legend>두 학기 연속으로 활동할 수 있나요?</legend>
+     <p class="explain">수료하려면 두 학기 활동이 필요합니다. 중간에 한 학기를 쉬어야 한다면 운영진과 먼저 상의할 수 있어요.</p>
+     <div class="options"><label class="check"><input name="terms" type="radio" value="yes" required>두 학기 연속 활동 가능</label>
+     <label class="check"><input name="terms" type="radio" value="discuss">사전 협의 필요</label></div>
+    </fieldset>
+    <div class="separator"></div>
+    <fieldset><legend>신촌 대면 면접</legend>
+    <p class="explain">참석 가능한 날짜를 모두 골라 주세요. 구체적인 시간은 서류 합격자에게 안내합니다.</p>
+    <div class="options days"><label class="check"><input name="sat" type="checkbox">1월 16일 토요일</label>
+    <label class="check"><input name="sun" type="checkbox">1월 17일 일요일</label></div>
+    <label class="times">면접 가능 시간 <em>선택</em><input type="text" name="availability" maxlength="300" placeholder="예) 토요일 오후 2시 이후, 일요일 종일"></label>
+    </fieldset>
+   </section>
+   <section class="page" hidden>
+    <h2 tabindex="-1">확인 및 제출</h2>
+    <div id="review"></div>
+    <div class="privacy">
+    <h3>개인정보 수집 및 이용</h3>
+    <p>BAY 운영진은 19기 서류 심사, 면접 일정 조율과 결과 안내를 위해 이름, 이메일, 휴대전화, 희망 팀, 지원서 답변, 참여 가능 일정을 수집합니다. 소속과 참고 링크는 선택한 경우에만 수집합니다.</p>
+    <p>지원서는 19기 선발 절차 종료 후 파기합니다. 동의를 거부할 수 있으나 동의 없이 지원서를 제출할 수 없습니다.</p>
+    <label class="check"><input type="checkbox" name="consent" required>개인정보 수집 및 이용에 동의합니다.</label>
+    </div>
+   </section>
+   <div id="problem" role="alert" tabindex="-1" hidden></div>
+   <div class="actions"><button id="prev" type="button" hidden><span aria-hidden="true">←</span> 이전</button>
+    <button class="primary" id="next" type="submit" disabled><span id="next-label">다음</span><span aria-hidden="true">→</span></button>
+   </div>
+   <p class="footnote" id="footnote">입력한 내용은 이 탭에만 임시 저장됩니다. 공용 기기에서는 작성을 마친 뒤 탭을 닫아 주세요.</p>
+  </form>
+  <section id="receipt" hidden>
+    <div class="kicker">19th Recruitment</div>
+    <h2 tabindex="-1">지원서가 접수됐어요.</h2>
+    <p id="success-note">1월 14일에 서류 전형 결과를 안내할 예정입니다.</p>
+    <dl class="schedule"><div><dt>접수 번호</dt><dd id="ticket"></dd></div><div><dt>접수 시각</dt><dd id="received"></dd></div></dl>
+    <p class="explain">수정이 필요하면 접수 번호와 함께 <a href="mailto:blockchainatyonsei@gmail.com">BAY 운영진</a>에게 알려 주세요.</p>
+    <a class="primary home" href="/">BAY 홈으로 <span aria-hidden="true">→</span></a>
+  </section>
+ </div>
+</main>
+</body></html>

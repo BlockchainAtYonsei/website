@@ -10,6 +10,19 @@ const deploymentId = process.env.RAILWAY_GIT_COMMIT_SHA?.slice(0, 12) || undefin
 
 const nextConfig: NextConfig = {
   output: "standalone",
+  // Serve the BAY landing page as a standalone document. The research,
+  // activity, organization and API routes keep using the App Router.
+  async rewrites() {
+    return {
+      beforeFiles: [
+        { source: "/", destination: "/bay19/home.html" },
+        { source: "/recruitment", destination: "/bay19/home.html" },
+        { source: "/apply", destination: "/apply/index.html" },
+      ],
+      afterFiles: [],
+      fallback: [],
+    };
+  },
   deploymentId,
   /* Same id for plain <img src="/…"> tags (lib/asset-url.ts), which next/image
      handles on its own. Inlined at build time in both server and client code. */

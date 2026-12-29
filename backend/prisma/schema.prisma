@@ -193,3 +193,14 @@ model SyncRun {
   @@index([resource, startedAt(sort: Desc)])
   @@map("sync_runs")
 }
+
+// Private 19기 applications. Never join these rows to public member profiles.
+model Application19 {
+  id             String   @id @db.Uuid
+  receipt        String   @unique
+  receivedAt     DateTime @default(now()) @map("received_at") @db.Timestamptz(3)
+  consentVersion String   @map("consent_version")
+  answers        Json
+
+  @@map("applications_19")
+}
