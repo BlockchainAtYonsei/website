@@ -3372,7 +3372,7 @@ if (Object.hasOwn(formerSections,location.hash)) history.replaceState(null, "", 
     player?.destroy();
     const shell = document.createElement("div");
     shell.className = "sky";
-    shell.innerHTML = '<div class="stage"><canvas id="visual" aria-hidden="true"></canvas><div class="opening"><div aria-hidden="true" class="bird"><canvas id="raptor"></canvas><canvas id="bay-block"></canvas></div><div class="founding-year"><canvas aria-hidden="true"></canvas></div><div class="intro-copy"><canvas aria-hidden="true"></canvas></div></div></div>';
+    shell.innerHTML = '<div class="stage"><canvas id="visual" aria-hidden="true"></canvas><div class="opening"><div aria-hidden="true" class="bird"><canvas id="raptor"></canvas><canvas id="bay-block"></canvas></div><div class="founding-year"><canvas aria-hidden="true"></canvas></div><div class="intro-copy"><canvas aria-hidden="true"></canvas><span lang="en">Korea’s First &amp; Largest Student-Run Blockchain Society</span></div></div></div>';
     main.prepend(shell);
     const view = mountHero(shell);
     const relief = main.parentElement.querySelector(".bay-relief") ? mountRelief(main.parentElement, mobile, () => stopped, view) : null;

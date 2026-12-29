@@ -133,7 +133,8 @@ strong {
   letter-spacing: .055em;
   text-transform: uppercase;
 }
-.sr {
+.sr,
+.intro-copy[data-painted] span {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -408,10 +409,16 @@ svg {
 .intro-copy canvas {
   display: none;
 }
-.intro-copy:after {
-  content: "Research, Engineering & Education";
+.intro-copy[data-painted] canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  image-rendering: auto;
+}
+.intro-copy span {
+  display: block;
   font:
-    italic 400 5cqw/1.05 Newsreader,
+    italic 400 4cqw/1.1 Newsreader,
     Georgia,
     serif;
   letter-spacing: -.02em;
@@ -1476,9 +1483,6 @@ summary:hover,
   }
   .intro-copy {
     text-align: center;
-  }
-  .intro-copy:after {
-    font-size: 5.75cqw;
   }
   .apply {
     top: clamp(10px, 3svh, 16px);
